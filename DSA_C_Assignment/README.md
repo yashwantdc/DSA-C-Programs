@@ -17,5 +17,4 @@ gcc program.c -o program
 ./program
 ```
 
-## Suggested GitHub upload
-Create a new public or private repository on GitHub, then upload the extracted `DSA_C_Assignment` folder using **Add file → Upload files**, or push it with Git from your computer.
+

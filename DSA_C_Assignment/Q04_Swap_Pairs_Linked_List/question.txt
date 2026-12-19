@@ -1,0 +1,3 @@
+Swap every two adjacent nodes in a linked list without changing node values.
+
+See the original uploaded assignment PDF for full examples and constraints.

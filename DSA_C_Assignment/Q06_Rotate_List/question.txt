@@ -1,0 +1,3 @@
+Rotate a linked list to the right by k positions.
+
+See the original uploaded assignment PDF for full examples and constraints.

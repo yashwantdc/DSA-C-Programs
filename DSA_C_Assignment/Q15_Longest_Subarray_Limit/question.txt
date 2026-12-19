@@ -1,0 +1,3 @@
+Find the longest non-empty subarray where the difference between maximum and minimum is at most limit.
+
+See the original uploaded assignment PDF for full examples and constraints.

@@ -1,0 +1,6 @@
+Assignment: Q04_Swap_Pairs_Linked_List
+Language: C (C11)
+Source: Data Structures programs.docx.pdf
+Program file: program.c
+Compile: gcc program.c -o program
+Run: ./program

@@ -1,0 +1,3 @@
+Recover a BST where exactly two node values have been swapped, without changing tree structure.
+
+See the original uploaded assignment PDF for full examples and constraints.
